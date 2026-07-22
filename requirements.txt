@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langgraph
+groq
+python-dotenv
+streamlit
+pydantic
+pdfplumber
